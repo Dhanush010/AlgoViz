@@ -1,0 +1,95 @@
+.pseudocode-container {
+  height: 100%;
+}
+
+.algorithm-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary-color);
+  margin-bottom: 16px;
+  text-align: center;
+  padding: 8px;
+  background-color: var(--background-color);
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+}
+
+.pseudocode {
+  background-color: var(--background-color);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  overflow-y: auto;
+  max-height: 400px;
+  margin-bottom: 16px;
+}
+
+.pseudocode-line {
+  display: flex;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border-color);
+  transition: all 0.2s ease;
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.pseudocode-line:last-child {
+  border-bottom: none;
+}
+
+.pseudocode-line.active {
+  background-color: rgba(37, 99, 235, 0.1);
+  border-left: 3px solid var(--primary-color);
+  font-weight: 600;
+}
+
+.line-number {
+  color: var(--secondary-color);
+  margin-right: 12px;
+  min-width: 20px;
+  text-align: right;
+  font-weight: 500;
+}
+
+.code {
+  color: var(--text-color);
+  flex: 1;
+  margin-right: 12px;
+}
+
+.description {
+  color: var(--secondary-color);
+  font-style: italic;
+  font-size: 12px;
+  max-width: 120px;
+  text-align: right;
+}
+
+.pseudocode-info {
+  background-color: var(--background-color);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  padding: 12px;
+  font-size: 12px;
+  color: var(--secondary-color);
+}
+
+.pseudocode-info p {
+  margin-bottom: 4px;
+}
+
+.pseudocode-info p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .pseudocode-line {
+    font-size: 12px;
+    padding: 6px 8px;
+  }
+  
+  .description {
+    max-width: 80px;
+    font-size: 11px;
+  }
+}
